@@ -1,5 +1,12 @@
-## Hi there 👋
+# Hi 👋 I'm Yugesh Karki
 
+
+💻 BIT Student | Full-Stack Learner  
+🚀 Passionate about MERN Stack, AI, and Web Development  
+🌱 Currently building real-world projects and improving my skills  
+
+## 🛠️ Tech Stack
+HTML • CSS • JavaScript • React • Node.js • Express • MongoDB
 <!--
 **yugeshkarki/yugeshkarki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
